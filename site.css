@@ -5,7 +5,7 @@
    TYPE Nunito 900 (the games' own logo face) + Nunito Sans
    LAYOUT laptop: nav bar, key art band with title bottom-left, two game covers side by side; phone: stacked */
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Nunito+Sans:wght@400;600;700&display=swap');
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121419);--ink:light-dark(#16181d,#f1efe9);--soft:light-dark(#5a5f6b,#a9adb7);--panel:light-dark(#f6f3ee,#1c1f26);--line:light-dark(#e6e1d8,#2b2f38);--orange:#ff6a2a;--honey:#f2a33a;--teal:light-dark(#1f8a93,#4cc2cc)}
+:root{color-scheme:dark;--bg:light-dark(#ffffff,#121419);--ink:light-dark(#16181d,#f1efe9);--soft:light-dark(#5a5f6b,#a9adb7);--panel:light-dark(#f6f3ee,#1c1f26);--line:light-dark(#e6e1d8,#2b2f38);--orange:#ff6a2a;--honey:#f2a33a;--teal:light-dark(#1f8a93,#4cc2cc)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -62,4 +62,4 @@ footer a{color:#ffb38f}
 .small{font-size:14px;color:var(--soft)}
 @media(max-width:820px){.split{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media (max-width:600px){.hero img{object-position:78% 0}}
+@media (max-width:600px){.hero img{height:auto;min-height:0;aspect-ratio:16/9;object-position:50% 0}.hero .cap{position:static;background:#2a1408;padding-top:18px}.hero h1{font-size:34px}.nav{gap:6px 14px;font-size:15px}.logo{font-size:19px;margin-right:0;width:100%}}
